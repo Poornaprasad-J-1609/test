@@ -13,5 +13,6 @@ class hh(JJ):
 b = hh(1,2,3,4)
 print(b.n)
 print("Hello world")
+print("kk")
 
 
